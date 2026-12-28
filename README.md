@@ -3,6 +3,8 @@
 [![npm](https://img.shields.io/npm/v/@spranab/discord-mcp)](https://www.npmjs.com/package/@spranab/discord-mcp)
 [![npm downloads](https://img.shields.io/npm/dm/@spranab/discord-mcp)](https://www.npmjs.com/package/@spranab/discord-mcp)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spranab-discord-mcp-300840c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spranab-discord-mcp-300840c4)
+
 
 Moderating a Discord server means clicking: open the server, find the channel,
 scroll for the message, open the member list, apply the timeout, write the
